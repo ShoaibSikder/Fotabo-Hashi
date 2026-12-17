@@ -15,6 +15,8 @@ function MemberAvatar({ member }) {
     <img
       src={member.image}
       alt={`${member.name} profile`}
+      width="80"
+      height="80"
       loading="lazy"
       onError={() => setFailed(true)}
       className="mx-auto h-20 w-20 rounded-full border-2 border-white object-cover shadow-sm"

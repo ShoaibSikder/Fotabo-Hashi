@@ -7,7 +7,7 @@ import Button from '../../../components/ui/Button.jsx';
 import { HERO_SLIDES } from '../data/heroSlides.js';
 
 export default function HeroSection() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [activeIndex, setActiveIndex] = useState(0);
   const [loadVideo] = useState(() => {
     if (typeof window === 'undefined') return false;
@@ -40,8 +40,9 @@ export default function HeroSection() {
     <div className="hero-overlay" />
     <div className="page-shell relative z-10 flex min-h-[370px] items-end justify-start pb-8 pt-20 text-left sm:min-h-[410px] sm:pb-10 lg:min-h-[440px] lg:pb-12">
       <div className="max-w-3xl">
-        <h1 className="max-w-3xl font-heading text-[clamp(2.6rem,6.8vw,5.5rem)] font-extrabold leading-[1.02] tracking-[-.065em] text-white">{t('slogan')}</h1>
-        <p className="mt-4 max-w-xl text-base leading-7 text-rose-50/90 sm:text-lg">{t('heroBody')}</p>
+        <h1 className="max-w-3xl font-heading text-[clamp(2.6rem,6.8vw,5.5rem)] font-extrabold leading-[1.02] tracking-[-.065em] text-white">{lang === 'bn' ? 'বাংলাদেশে রক্তদাতা খুঁজুন' : 'Find blood donors in Bangladesh'}</h1>
+        <p className="mt-4 max-w-xl text-base leading-7 text-rose-50/90 sm:text-lg">{lang === 'bn' ? 'ফটাব হাসির মাধ্যমে স্বেচ্ছায় রক্তদাতা খুঁজুন এবং জরুরি রক্তের অনুরোধ জানান।' : 'Find volunteer blood donors and share urgent blood requests with the Fotabo Hashi community.'}</p>
+        <p className="mt-2 max-w-xl text-sm leading-6 text-rose-50/80">{t('heroBody')}</p>
         <div className="mt-4 flex flex-row justify-start gap-2.5 sm:mt-5 sm:gap-3">
           <Link to="/donors" className="min-w-0 flex-1"><Button variant="primary" className="w-full !min-h-12 !rounded-full !px-2.5 !text-xs !text-brand-deep !shadow-[0_5px_16px_rgba(0,0,0,0.22)] hover:!shadow-[0_6px_18px_rgba(0,0,0,0.26)] sm:!min-h-14 sm:!px-7 sm:!text-sm"><span className="truncate text-white">{t('findDonor')}</span><ArrowRight className="shrink-0" size={16} /></Button></Link>
           <a href="#about" className="inline-flex min-h-12 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full border border-white/40 px-2.5 text-xs font-bold text-white transition-colors hover:bg-white/10 sm:min-h-14 sm:gap-2 sm:px-7 sm:text-sm">{t('learnMore')}<ArrowDown className="shrink-0" size={16} /></a>

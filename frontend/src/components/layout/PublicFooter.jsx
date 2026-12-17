@@ -17,6 +17,7 @@ import { API_ENDPOINTS } from "../../services/endpointConfig.js";
 
 const companyLinks = [
   { label: "aboutEyebrow", to: "/#about" },
+  { label: "bloodDonorGuides", to: "/guides/" },
   { label: "contactUs", to: "https://www.facebook.com/fotabo.hasi" },
   { label: "becomeDonor", to: "/register" },
   { label: "notices", to: "/#notices" },
@@ -64,6 +65,10 @@ function FooterLink({ label, to, t, onContactClick }) {
     </>
   );
 
+  if (to === "/guides/") {
+    return <a className={className} href={to}>{content}</a>;
+  }
+
   if (to.startsWith("/")) {
     return (
       <Link className={className} to={to}>
@@ -106,6 +111,8 @@ export default function PublicFooter() {
             <img
               src="/images/fotabo-hashi-logo.webp"
               alt=""
+              width="512"
+              height="508"
               className="h-10 w-10 object-contain"
             />
             {organization?.name || "Fotabo Hashi"}
@@ -191,6 +198,8 @@ export default function PublicFooter() {
             <img
               src="/images/developer.jpg"
               alt="MD. Shoaib Sikder"
+              width="914"
+              height="983"
               className="h-16 w-16 shrink-0 rounded-full border-2 border-white/15 object-cover"
               loading="lazy"
             />

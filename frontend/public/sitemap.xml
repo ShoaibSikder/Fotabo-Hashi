@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://fotabohashi.vercel.app/</loc>
-  </url>
+  <url><loc>https://fotabohashi.vercel.app/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/find-blood-donors-ashuganj/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/request-blood-on-fotabo-hashi/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/register-as-a-blood-donor/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/update-donor-availability/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/fotabo-hashi-service-area/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fotabohashi.vercel.app/guides/contact-fotabo-hashi/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

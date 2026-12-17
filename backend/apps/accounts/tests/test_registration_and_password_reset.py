@@ -66,6 +66,7 @@ class RegistrationAndPasswordResetTests(APITestCase):
             self.assertEqual(user.profile.name, "Ayesha Rahman")
             self.assertEqual(user.profile.phone, "+8801712345678")
             self.assertEqual(user.profile.blood_group, "A+")
+            self.assertTrue(user.profile.is_available_for_donation)
             self.assertTrue(user.check_password("UniqueStrongPassword!72"))
             self.assertTrue(
                 AuditLog.objects.filter(actor=user, resource_type="User").exists()

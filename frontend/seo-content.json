@@ -1,0 +1,133 @@
+{
+  "siteUrl": "https://fotabohashi.vercel.app",
+  "siteName": "Fotabo Hashi",
+  "lastUpdated": "2026-12-17",
+  "guides": [
+    {
+      "slug": "find-blood-donors-ashuganj",
+      "metaTitle": "Find Blood Donors in Ashuganj | Fotabo Hashi",
+      "title": "How to Find Blood Donors in Ashuganj",
+      "description": "Find blood donors in Ashuganj with Fotabo Hashi: search by blood group and location, then learn how to confirm current availability.",
+      "phrase": "find blood donors in Ashuganj",
+      "related": ["blood donor in Ashuganj", "search blood donors by group", "blood donation Bangladesh"],
+      "subheading": "Find blood donor listings around Ashuganj",
+      "answer": "To find blood donors in Ashuganj, create a Fotabo Hashi account, sign in, and open Find Donors. Search by blood group and location, then contact a listed donor to confirm availability. The directory depends on members' profile details, so a listing does not guarantee that someone can donate.",
+      "details": [
+        "Fotabo Hashi is a voluntary blood donation and community support platform based in Ashuganj, Brahmanbaria. Its member donor directory can be searched by blood group and location after sign-in.",
+        "Check that the blood group and location are correct, and contact a donor to confirm current availability before making plans. If no suitable listing appears, broaden the location search or ask the care team directly for guidance. Fotabo Hashi cannot guarantee that a donor will be available for a particular request."
+      ],
+      "faqs": [
+        { "question": "Can I search the donor directory without an account?", "answer": "No. Donor search is part of the signed-in member area. Create an account or sign in to use it." },
+        { "question": "Does a directory listing confirm a donor is available now?", "answer": "No. Contact the listed donor to confirm current availability before relying on a listing." }
+      ],
+      "linkText": "Create an account to use donor search",
+      "link": "/register/",
+      "relatedGuides": ["fotabo-hashi-service-area", "register-as-a-blood-donor"]
+    },
+    {
+      "slug": "request-blood-on-fotabo-hashi",
+      "metaTitle": "Request Blood Online in Bangladesh | Fotabo Hashi",
+      "title": "How to Request Blood Online in Bangladesh",
+      "description": "Request blood online in Bangladesh with Fotabo Hashi. Learn which details to add and how to follow a request while protecting patient privacy.",
+      "phrase": "request blood online Bangladesh",
+      "related": ["post a blood request", "urgent blood request", "blood request Ashuganj"],
+      "subheading": "Publishing a blood request online in Bangladesh",
+      "answer": "To request blood online in Bangladesh with Fotabo Hashi, sign in and open the request form. Enter the blood group, number of units, and hospital or area; additional details are optional. Share only information needed to coordinate help, then follow the request from your account. A post does not guarantee a donor response.",
+      "details": [
+        "The request form requires the blood group, units needed, and hospital or area. It also accepts optional additional details. Use clear, current information so members can understand what is being requested.",
+        "Avoid adding unnecessary patient identifiers or private medical information to the optional details. After publishing, use the member request area to review the request. For urgent medical decisions, contact the treating hospital or qualified medical professionals directly."
+      ],
+      "faqs": [
+        { "question": "Can I publish a request without signing in?", "answer": "No. Creating a blood request is available to signed-in members." },
+        { "question": "Does posting guarantee that blood will be found?", "answer": "No. Fotabo Hashi shares requests with its community, but a donor response or donation cannot be guaranteed." }
+      ],
+      "linkText": "Create a Fotabo Hashi account",
+      "link": "/register/",
+      "relatedGuides": ["find-blood-donors-ashuganj", "fotabo-hashi-service-area"]
+    },
+    {
+      "slug": "register-as-a-blood-donor",
+      "metaTitle": "Register as a Blood Donor in Bangladesh | Fotabo Hashi",
+      "title": "How to Register as a Blood Donor in Bangladesh",
+      "description": "Register as a blood donor in Bangladesh with Fotabo Hashi. Create an account, add your blood group and location, and keep availability current.",
+      "phrase": "register as a blood donor Bangladesh",
+      "related": ["volunteer blood donor registration", "blood donor account", "blood donation Ashuganj"],
+      "subheading": "Complete your blood donor profile",
+      "answer": "To register as a blood donor in Bangladesh with Fotabo Hashi, create an account with your name, email, phone number, and blood group. After signing in, review your profile and add your area and current availability. Keep those details accurate so people using the member directory have useful information.",
+      "details": [
+        "The registration form asks for a name, email address, phone number, blood group, and password. Once signed in, the profile lets you update your name, phone, blood group, location, and donation availability.",
+        "Only mark yourself available when you are willing to be contacted. Update the setting when that changes. A directory profile helps members connect; it is not a medical assessment of eligibility to donate. Follow advice from qualified medical staff about whether you can donate."
+      ],
+      "faqs": [
+        { "question": "Can I change my donor details later?", "answer": "Yes. Sign in and edit your profile to update your contact details, blood group, location, or availability." },
+        { "question": "Does creating a profile determine medical eligibility?", "answer": "No. Ask qualified medical staff to assess whether you can donate." }
+      ],
+      "linkText": "Register with Fotabo Hashi",
+      "link": "/register/",
+      "relatedGuides": ["update-donor-availability", "find-blood-donors-ashuganj"]
+    },
+    {
+      "slug": "update-donor-availability",
+      "metaTitle": "Update Blood Donor Availability | Fotabo Hashi",
+      "title": "How to Update Blood Donor Availability",
+      "description": "Fotabo Hashi members can change the availability setting in their profile. Keep it current so the donor directory is more useful.",
+      "phrase": "update blood donor availability",
+      "related": ["donor availability status", "edit blood donor profile", "blood donor directory"],
+      "subheading": "Managing blood donor availability",
+      "answer": "To update blood donor availability on Fotabo Hashi, sign in and open your profile. Change the Available to donate setting and save your profile. The directory uses this setting to show whether you may be available; it is not a promise to donate or a medical eligibility decision.",
+      "details": [
+        "The profile includes an availability control labeled Available to donate. You can update it along with your phone number, blood group, and location whenever your information changes.",
+        "Keep the setting accurate and contactable details current. If you are unsure whether donating is medically appropriate, speak with qualified medical staff; the website setting does not assess health or eligibility."
+      ],
+      "faqs": [
+        { "question": "Does the availability setting confirm that I can donate?", "answer": "No. It only tells directory users that you may be available. A qualified professional must assess donation eligibility." },
+        { "question": "Where do I update my location?", "answer": "Sign in, open your profile, edit the location field, and save your changes." }
+      ],
+      "linkText": "Sign in to update your profile",
+      "link": "/login/",
+      "relatedGuides": ["register-as-a-blood-donor", "find-blood-donors-ashuganj"]
+    },
+    {
+      "slug": "fotabo-hashi-service-area",
+      "metaTitle": "Blood Donation in Ashuganj, Brahmanbaria | Fotabo Hashi",
+      "title": "Where to Find Blood Donation Support in Ashuganj?",
+      "description": "Blood donation support in Ashuganj and Brahmanbaria: learn about Fotabo Hashi's location and the limits of its online donor directory.",
+      "phrase": "blood donation Ashuganj Brahmanbaria",
+      "related": ["blood donor Ashuganj", "blood donation Brahmanbaria", "blood donor Bangladesh"],
+      "subheading": "Blood donation support in Ashuganj and Brahmanbaria",
+      "answer": "Fotabo Hashi is a social and voluntary organization based in Ashuganj, Brahmanbaria, Bangladesh. Its website provides member tools for searching donors by blood group and location and for sharing blood requests. Actual directory coverage depends on member profiles; the organization cannot promise a donor in every area.",
+      "details": [
+        "The public site identifies Fotabo Hashi with Ashuganj, Brahmanbaria, and describes its work as voluntary blood donation and community support. Members can enter a location when searching the donor directory or creating a request.",
+        "A search can only show information available in the directory. If your area has no matching profile, contact the organization to ask what options may be available. Do not treat a search result as a confirmed donor or as a substitute for hospital guidance."
+      ],
+      "faqs": [
+        { "question": "Is Fotabo Hashi based in Ashuganj?", "answer": "Yes. The organization identifies its location as Ashuganj, Brahmanbaria, Bangladesh." },
+        { "question": "Are donors guaranteed in every district?", "answer": "No. Donor search coverage depends on member profiles and current availability." }
+      ],
+      "linkText": "Contact Fotabo Hashi",
+      "link": "mailto:fotabohasi@gmail.com",
+      "relatedGuides": ["request-blood-on-fotabo-hashi", "find-blood-donors-ashuganj"]
+    },
+    {
+      "slug": "contact-fotabo-hashi",
+      "metaTitle": "Contact Fotabo Hashi | Email and Facebook",
+      "title": "How to Contact Fotabo Hashi",
+      "description": "Contact Fotabo Hashi in Ashuganj, Brahmanbaria by email or through its official Facebook page for organization questions.",
+      "phrase": "contact Fotabo Hashi",
+      "related": ["Fotabo Hashi email", "Fotabo Hashi Ashuganj", "blood donation organization Brahmanbaria"],
+      "subheading": "Fotabo Hashi contact details",
+      "answer": "You can contact Fotabo Hashi by email at fotabohasi@gmail.com or visit its Facebook page at facebook.com/fotabo.hasi. The organization is based in Ashuganj, Brahmanbaria. Use these public channels for organization questions; do not send unnecessary patient or account details in an initial message.",
+      "details": [
+        "The website lists fotabohasi@gmail.com and links to the Fotabo Hashi Facebook page. Its stated location is Ashuganj, Brahmanbaria, Bangladesh.",
+        "When asking about a blood request, share only the details needed for the team to understand your question. For urgent medical care or treatment decisions, contact the hospital or qualified medical professionals directly."
+      ],
+      "faqs": [
+        { "question": "What is Fotabo Hashi's email address?", "answer": "The website lists fotabohasi@gmail.com." },
+        { "question": "Where is Fotabo Hashi based?", "answer": "The organization is based in Ashuganj, Brahmanbaria, Bangladesh." }
+      ],
+      "linkText": "Email Fotabo Hashi",
+      "link": "mailto:fotabohasi@gmail.com",
+      "relatedGuides": ["fotabo-hashi-service-area", "request-blood-on-fotabo-hashi"]
+    }
+  ]
+}

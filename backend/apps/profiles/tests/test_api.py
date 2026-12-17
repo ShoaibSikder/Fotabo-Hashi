@@ -58,6 +58,18 @@ class TestMyProfileAPI:
         assert review.status == DonationCountReview.Status.PENDING
         assert response.data["donation_count_review_status"] == "PENDING"
 
+    def test_authenticated_user_can_mark_themselves_unavailable_for_donation(self):
+        response = self.client.patch(
+            "/api/v1/profile/me/",
+            {"is_available_for_donation": False},
+            format="json",
+        )
+
+        assert response.status_code == 200
+        assert response.data["is_available_for_donation"] is False
+        self.user.refresh_from_db()
+        assert self.user.profile.is_available_for_donation is False
+
     def test_decreased_self_report_is_flagged_for_review(self):
         profile = self.user.profile
         profile.self_reported_donation_count = 5

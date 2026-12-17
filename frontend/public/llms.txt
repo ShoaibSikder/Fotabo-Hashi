@@ -1,0 +1,20 @@
+# Fotabo Hashi
+
+> Fotabo Hashi is a voluntary blood donation and community support organization based in Ashuganj, Brahmanbaria, Bangladesh. Its website helps members search a donor directory and share blood requests. Directory listings depend on member information and do not guarantee donor availability.
+
+## Key pages
+
+- [Home](https://fotabohashi.vercel.app/): Organization overview and contact details.
+- [Blood donor guides](https://fotabohashi.vercel.app/guides/): Practical help for using Fotabo Hashi.
+- [How to Find Blood Donors in Ashuganj](https://fotabohashi.vercel.app/guides/find-blood-donors-ashuganj/): Find blood donors in Ashuganj with Fotabo Hashi: search by blood group and location, then learn how to confirm current availability.
+- [How to Request Blood Online in Bangladesh](https://fotabohashi.vercel.app/guides/request-blood-on-fotabo-hashi/): Request blood online in Bangladesh with Fotabo Hashi. Learn which details to add and how to follow a request while protecting patient privacy.
+- [How to Register as a Blood Donor in Bangladesh](https://fotabohashi.vercel.app/guides/register-as-a-blood-donor/): Register as a blood donor in Bangladesh with Fotabo Hashi. Create an account, add your blood group and location, and keep availability current.
+- [How to Update Blood Donor Availability](https://fotabohashi.vercel.app/guides/update-donor-availability/): Fotabo Hashi members can change the availability setting in their profile. Keep it current so the donor directory is more useful.
+- [Where to Find Blood Donation Support in Ashuganj?](https://fotabohashi.vercel.app/guides/fotabo-hashi-service-area/): Blood donation support in Ashuganj and Brahmanbaria: learn about Fotabo Hashi's location and the limits of its online donor directory.
+- [How to Contact Fotabo Hashi](https://fotabohashi.vercel.app/guides/contact-fotabo-hashi/): Contact Fotabo Hashi in Ashuganj, Brahmanbaria by email or through its official Facebook page for organization questions.
+- [Register](https://fotabohashi.vercel.app/register/): Create a member account.
+- [Contact](https://fotabohashi.vercel.app/guides/contact-fotabo-hashi/): Public contact information.
+
+## Sitemap
+
+- [XML sitemap](https://fotabohashi.vercel.app/sitemap.xml)
