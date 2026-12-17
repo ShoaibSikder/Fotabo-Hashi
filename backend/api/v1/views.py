@@ -4,6 +4,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 from apps.common.responses.api import success_response
+from infrastructure.monitoring.checks import check_database_connection
 from infrastructure.monitoring.health import get_readiness_status
 
 
@@ -48,6 +49,33 @@ class LivenessCheckView(APIView):
 
     def get(self, request):
         return success_response(data={"status": "ok"})
+
+
+@extend_schema(
+    tags=["Health"],
+    summary="Database warmup check",
+    responses={200: OpenApiTypes.OBJECT, 503: OpenApiTypes.OBJECT},
+    description="Runs a lightweight database query for uptime monitoring.",
+)
+class WarmupCheckView(APIView):
+    authentication_classes = []
+    permission_classes = []
+
+    def get(self, request):
+        database = check_database_connection()
+        if database["status"] == "ok":
+            return success_response(data={"status": "warm", "database": "ok"})
+        return Response(
+            {
+                "success": False,
+                "error": {
+                    "code": "SERVICE_UNAVAILABLE",
+                    "message": "The database is unavailable.",
+                    "request_id": request.request_id,
+                },
+            },
+            status=status.HTTP_503_SERVICE_UNAVAILABLE,
+        )
 
 
 @extend_schema(
