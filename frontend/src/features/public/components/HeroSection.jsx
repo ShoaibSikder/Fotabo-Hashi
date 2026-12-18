@@ -39,7 +39,7 @@ export default function HeroSection() {
     <div className="hero-overlay" />
     <div className="page-shell relative z-10 flex min-h-[370px] flex-col justify-between pb-5 pt-5 text-left sm:min-h-[410px] sm:pt-8 md:min-h-[440px] md:pb-10 md:pt-20 lg:min-h-[480px] lg:pb-12">
       <div className="w-full max-w-3xl">
-        <h1 className="max-w-[16ch] text-balance font-heading text-[clamp(1.8rem,8vw,2.4rem)] font-extrabold leading-[1.08] tracking-tight text-slate-950 md:max-w-3xl md:text-wrap md:text-[clamp(2.6rem,6.8vw,5.5rem)] md:leading-[1.02] md:tracking-[-.065em]">{lang === 'bn' ? 'বাংলাদেশে রক্তদাতা খুঁজুন' : 'Find blood donors in Bangladesh'}</h1>
+        <h1 className="max-w-[16ch] text-balance font-heading text-[clamp(1.55rem,6.6vw,2rem)] font-extrabold leading-[1.08] tracking-tight text-slate-950 md:max-w-3xl md:text-wrap md:text-[clamp(2.6rem,6.8vw,5.5rem)] md:leading-[1.02] md:tracking-[-.065em]">{t('slogan')}</h1>
         <p className="mt-2 max-w-sm text-[15px] leading-6 text-slate-800 md:hidden">{t('heroMobile')}</p>
         <p className="mt-4 hidden max-w-xl text-lg leading-7 text-slate-800 md:block">{lang === 'bn' ? 'ফটাব হাসির মাধ্যমে স্বেচ্ছায় রক্তদাতা খুঁজুন এবং জরুরি রক্তের অনুরোধ জানান।' : 'Find volunteer blood donors and share urgent blood requests with the Fotabo Hashi community.'}</p>
         <p className="mt-2 hidden max-w-xl text-sm leading-6 text-slate-700 md:block">{t('heroBody')}</p>
