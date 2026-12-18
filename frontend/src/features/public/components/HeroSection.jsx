@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import { ArrowDown, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useLang } from '../../../contexts/LanguageContext.jsx';
-import Button from '../../../components/ui/Button.jsx';
 import { HERO_SLIDES } from '../data/heroSlides.js';
 
 export default function HeroSection() {
@@ -38,14 +37,15 @@ export default function HeroSection() {
       <video key={slide.src} className="hero-video animate-[heroFadeIn_700ms_ease]" src={slide.src} autoPlay muted loop playsInline preload="metadata" aria-label={slide.alt} onError={(event) => { event.currentTarget.style.display = 'none'; }} />
     ) : null}
     <div className="hero-overlay" />
-    <div className="page-shell relative z-10 flex min-h-[370px] items-end justify-start pb-8 pt-20 text-left sm:min-h-[410px] sm:pb-10 lg:min-h-[440px] lg:pb-12">
-      <div className="max-w-3xl">
-        <h1 className="max-w-3xl font-heading text-[clamp(2.6rem,6.8vw,5.5rem)] font-extrabold leading-[1.02] tracking-[-.065em] text-white">{lang === 'bn' ? 'বাংলাদেশে রক্তদাতা খুঁজুন' : 'Find blood donors in Bangladesh'}</h1>
-        <p className="mt-4 max-w-xl text-base leading-7 text-rose-50/90 sm:text-lg">{lang === 'bn' ? 'ফটাব হাসির মাধ্যমে স্বেচ্ছায় রক্তদাতা খুঁজুন এবং জরুরি রক্তের অনুরোধ জানান।' : 'Find volunteer blood donors and share urgent blood requests with the Fotabo Hashi community.'}</p>
-        <p className="mt-2 max-w-xl text-sm leading-6 text-rose-50/80">{t('heroBody')}</p>
-        <div className="mt-4 flex flex-row justify-start gap-2.5 sm:mt-5 sm:gap-3">
-          <Link to="/donors" className="min-w-0 flex-1"><Button variant="primary" className="w-full !min-h-12 !rounded-full !px-2.5 !text-xs !text-brand-deep !shadow-[0_5px_16px_rgba(0,0,0,0.22)] hover:!shadow-[0_6px_18px_rgba(0,0,0,0.26)] sm:!min-h-14 sm:!px-7 sm:!text-sm"><span className="truncate text-white">{t('findDonor')}</span><ArrowRight className="shrink-0" size={16} /></Button></Link>
-          <a href="#about" className="inline-flex min-h-12 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full border border-white/40 px-2.5 text-xs font-bold text-white transition-colors hover:bg-white/10 sm:min-h-14 sm:gap-2 sm:px-7 sm:text-sm">{t('learnMore')}<ArrowDown className="shrink-0" size={16} /></a>
+    <div className="page-shell relative z-10 flex min-h-[370px] items-end justify-start pb-5 pt-20 text-left sm:min-h-[410px] md:pb-10 lg:min-h-[440px] lg:pb-12">
+      <div className="w-full max-w-3xl">
+        <h1 className="max-w-[16ch] text-balance font-heading text-[clamp(1.7rem,7vw,2.25rem)] font-extrabold leading-[1.12] tracking-tight text-white md:max-w-3xl md:text-wrap md:text-[clamp(2.6rem,6.8vw,5.5rem)] md:leading-[1.02] md:tracking-[-.065em]">{lang === 'bn' ? 'বাংলাদেশে রক্তদাতা খুঁজুন' : 'Find blood donors in Bangladesh'}</h1>
+        <p className="mt-2 max-w-sm text-sm leading-5 text-white md:hidden">{t('heroMobile')}</p>
+        <p className="mt-4 hidden max-w-xl text-lg leading-7 text-rose-50/90 md:block">{lang === 'bn' ? 'ফটাব হাসির মাধ্যমে স্বেচ্ছায় রক্তদাতা খুঁজুন এবং জরুরি রক্তের অনুরোধ জানান।' : 'Find volunteer blood donors and share urgent blood requests with the Fotabo Hashi community.'}</p>
+        <p className="mt-2 hidden max-w-xl text-sm leading-6 text-rose-50/80 md:block">{t('heroBody')}</p>
+        <div className="mt-3 flex max-w-sm flex-row justify-start gap-2.5 md:mt-5 md:max-w-none md:gap-3">
+          <Link to="/donors" className="neu-btn neu-red min-w-0 flex-1 !rounded-full !px-2.5 !text-xs !shadow-[0_5px_16px_rgba(0,0,0,0.22)] hover:!shadow-[0_6px_18px_rgba(0,0,0,0.26)] md:!min-h-14 md:!px-7 md:!text-sm">{t('findDonor')}<ArrowRight className="shrink-0" size={16} /></Link>
+          <a href="#about" className="inline-flex min-h-11 min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full border border-white/60 px-2.5 text-xs font-bold text-white transition-colors hover:bg-white/10 md:min-h-14 md:gap-2 md:px-7 md:text-sm">{t('learnMore')}<ArrowDown className="shrink-0" size={16} /></a>
         </div>
       </div>
     </div>

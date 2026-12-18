@@ -17,10 +17,12 @@ function AuthSkeleton() {
 }
 
 export function PublicContentSkeleton() {
+  const home = useLocation().pathname === '/';
   return (
     <div aria-hidden="true">
-      <div className="page-shell space-y-8 py-6 sm:py-8">
-        <Skeleton className="h-[300px] rounded-3xl sm:h-[380px] lg:h-[440px]" />
+      {home && <div className="h-[370px] bg-[#641717] sm:h-[410px] md:hidden" />}
+      <div className={`page-shell space-y-8 py-6 sm:py-8 ${home ? 'max-md:!pt-0' : ''}`}>
+        <Skeleton className={`h-[300px] rounded-3xl sm:h-[380px] lg:h-[440px] ${home ? 'max-md:hidden' : ''}`} />
         <div className="mx-auto max-w-2xl space-y-4 py-4">
           <Skeleton className="mx-auto h-4 w-28" />
           <Skeleton className="mx-auto h-9 w-2/3" />
@@ -37,7 +39,7 @@ export function PublicContentSkeleton() {
 function PublicSkeleton() {
   return (
     <>
-      <div className="page-shell flex h-[72px] items-center justify-between" aria-hidden="true">
+      <div className="page-shell relative z-10 -mb-14 flex h-14 items-center justify-between md:mb-0 md:h-[72px]" aria-hidden="true">
         <Skeleton className="h-10 w-44" />
         <Skeleton className="hidden h-9 w-72 lg:block" />
         <Skeleton className="h-10 w-28 rounded-full" />
